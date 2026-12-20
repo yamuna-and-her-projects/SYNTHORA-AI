@@ -1,0 +1,11 @@
+Feature,Total Variation Distance,Similarity (%)
+job,0.0448,95.52
+marital,0.0241,97.59
+education,0.0067,99.33
+default,0.002,99.8
+housing,0.0242,97.58
+loan,0.0178,98.22
+contact,0.008,99.2
+month,0.0374,96.26
+poutcome,0.0084,99.16
+y,0.003,99.7

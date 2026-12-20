@@ -1,0 +1,8 @@
+Metric,Value
+Original Mean Distance,0.271968240615327
+Synthetic Mean Distance,0.34338852559585814
+Original Median Distance,0.18103572326559172
+Synthetic Median Distance,0.30053175536523813
+Distance Threshold,0.048338854168081424
+Potentially High-Risk Records,12.0
+Potential Risk Percentage,1.2

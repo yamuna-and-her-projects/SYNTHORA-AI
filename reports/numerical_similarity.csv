@@ -1,0 +1,8 @@
+Feature,KS Statistic,Similarity (%)
+age,0.063,93.7
+balance,0.2215,77.85
+day,0.0485,95.15
+duration,0.0951,90.49
+campaign,0.213,78.7
+pdays,0.1554,84.46
+previous,0.0754,92.46
