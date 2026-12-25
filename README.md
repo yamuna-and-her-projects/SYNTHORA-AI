@@ -302,7 +302,10 @@ SYNTHORA AI explores how synthetic data generation can help make data experiment
 **Generate Intelligence. Preserve Privacy.**
 
 
+-----------------------------------------------------------------------------------------------------------------------------
 
 **- Yamuna S**
+
 **Started date:  15.12.26**
+
 **completion date: 20.12.26**
