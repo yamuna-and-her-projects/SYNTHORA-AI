@@ -1,5 +1,5 @@
-# SYNTHORA AI
-### Generate Intelligence. Preserve Privacy.
+# SYNTHORA AI                                                                                  Started date:  15.12.26
+### Generate Intelligence. Preserve Privacy.                                                   completion date:  20.12.26
 
 **An AI-powered synthetic data generation and evaluation platform for structured datasets.**
 
